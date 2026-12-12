@@ -87,9 +87,13 @@ reply. With one training sentence per medical tag, a question phrased away from 
 sentence can land on a conversational tag with high confidence. The `Limits` section
 below is the honest summary of that.
 
-There is no hosted demo. The [project page on Hugging Face](https://huggingface.co/spaces/elsayedelmandoh/medical-intent-chatbot)
-is a static overview of the repository, not a running bot; run it locally with the steps
-below.
+The [browser demo on Hugging Face](https://huggingface.co/spaces/elsayedelmandoh/medical-intent-chatbot)
+runs the same network in the page itself: the exported weights, the Porter stemmer, the bag
+of words and the three-layer classifier are plain JavaScript there, with the same 0.75 gate
+before it answers. Inference happens in the browser, with no server, no API key and no GPU.
+You can also run it locally with the steps below.
+
+![The browser demo answering a medication question: intent medical_info_1, confidence 100%](docs/assets/browser-demo.png)
 
 ## Install
 
@@ -178,6 +182,7 @@ because the tag list and the vocabulary are stored inside the checkpoint.
 | `requirements.txt` | pinned versions |
 | `docs/figures/fig-sela.png` | the end-to-end figure |
 | `docs/media/demo-20s.mp4`, `demo-poster.png` | the recording and its poster frame |
+| `docs/assets/browser-demo.png` | screenshot of the browser demo |
 
 ## The hackathon
 
